@@ -1,0 +1,10 @@
+<properties>
+    <!-- Feld-IDs siehe settings.xml / EasyView.mc -->
+    <property id="TopField" type="number">1</property>
+    <property id="BottomField" type="number">2</property>
+    <!-- Index in die Farbliste, 99 = eigene Hex-Farbe -->
+    <property id="MinuteColor" type="number">0</property>
+    <property id="CustomColor" type="string">FF1493</property>
+    <property id="ShowStepRing" type="boolean">true</property>
+    <property id="ShowIcons" type="boolean">true</property>
+</properties>

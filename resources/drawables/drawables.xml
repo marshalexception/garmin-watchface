@@ -1,0 +1,6 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+    <!-- Breite relativ zum Display, passt so zur Schriftgröße der Felder.
+         Ohne Palette, sonst lässt sich die Grafik nicht einfärben (tintColor). -->
+    <bitmap id="Heart" filename="heart.svg" scaleX="7.8%" scaleRelativeTo="screen" dithering="none" automaticPalette="false"/>
+</drawables>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="106" viewBox="-6 -6 112 106">
+  <!-- Schwarzer Hintergrund statt Transparenz, sonst geht die Kantenglättung verloren.
+       Der Rand ist nötig, weil drawBitmap2 die äußerste Pixelreihe verdoppelt. -->
+  <rect x="-6" y="-6" width="112" height="106" fill="#000000"/>
+  <!-- Exakt spiegelsymmetrisch zu x = 50 -->
+  <path fill="#FFFFFF" d="M50 12 C43 4 35 0 27 0 C11 0 0 12 0 28 C0 52 22 66 50 94 C78 66 100 52 100 28 C100 12 89 0 73 0 C65 0 57 4 50 12 Z"/>
+</svg>

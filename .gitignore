@@ -1,0 +1,33 @@
+# Build-Ausgabe (Monkey C / Connect IQ)
+/bin/
+/gen/
+/mir/
+/internal-mir/
+/external-mir/
+*.prg
+*.prg.debug.xml
+*.iq
+*-settings.json
+*-fit_contributions.json
+
+# Developer Key – niemals veröffentlichen!
+developer_key*
+*.der
+*.pem
+*.key
+
+# Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Lokale Claude-Code-Einstellungen
+.claude/settings.local.json
+
+# Betriebssystem und temporäre Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
