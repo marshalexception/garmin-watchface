@@ -12,7 +12,8 @@ Jedes Design liegt als eigenständiges Projekt in einem eigenen Unterordner.
 2. VS Code + Erweiterung **Monkey C** installieren, dann `Monkey C: Generate a Developer Key`.
 3. Den Ordner des Watchfaces (z. B. `easy`) in VS Code öffnen, `F5` / „Run App“ → startet im Simulator. Im Simulator unter
    *File → Edit Persistent Storage → Edit Application.Properties* lassen sich die Einstellungen testen.
-4. Auf die Uhr: `Monkey C: Build for Device` → die `.prg` per USB nach `GARMIN/APPS/` kopieren.
+4. Auf die Uhr: `Monkey C: Build for Device`, als Ausgabeordner den Root-Ordner dieses Repos wählen. Die Datei heißt
+   automatisch wie der Watchface-Ordner (`easy` → `easy.prg`). Diese `.prg` per USB nach `GARMIN/APPS/` kopieren.
    (Einstellungen in der Connect-App gibt es erst, wenn es über den Connect IQ Store – auch als
    Beta/privat – installiert ist. Bei Sideload: Standardwerte in `resources/settings/properties.xml` ändern.)
 
