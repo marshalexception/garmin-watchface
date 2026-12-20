@@ -1,10 +1,9 @@
 # Build-Ausgabe (Monkey C / Connect IQ)
-/bin/
-/gen/
-/mir/
-/internal-mir/
-/external-mir/
-*.prg
+bin/
+gen/
+mir/
+internal-mir/
+external-mir/
 *.prg.debug.xml
 *.iq
 *-settings.json
